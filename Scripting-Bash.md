@@ -2,8 +2,17 @@
 
 ## Topics
 
-- 
-
+1. Basics
+ - [Script Structure]()
+ - [Strings, Quoting, and Escaping Characters]()
+ - [Variables]()
+ - [Loops]()
+ - [Testing]()
+ - 
+2. Other
+ - [one]()
+ - [two]()
+ - [three]()
 
 ## Main References
 
