@@ -7,7 +7,7 @@ Scripts start with a '*shebang*', denoting which processor to use to run the scr
 ```
 #!/bin/sh        # used for whatever the default shell is on your system
 #!/bin/bash      # used for the bash shell (I use this to be explicit)
-#!/usr/bin/perl  #may be used for a Perl script if that is where Perl is installed
+#!/usr/bin/perl  # may be used for a Perl script if that is where Perl is installed
 ```
 
 ## Comments
