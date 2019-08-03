@@ -1,6 +1,6 @@
-# Script Structure
+# Script Basics
 
-## Starting the script
+## The Shebang
 
 Scripts start with a '*shebang*', denoting which processor to use to run the script.
 
@@ -30,12 +30,10 @@ Commands and their arguments must be spaced appropriately.
 
 ## Script Names and Permissions
 
-Scripts are named anything except built-in command names, with or without a `.sh` suffix.
-
-More importantly, the script must have the `Execute` flag set.
+Scripts can be named anything unique, with or without a `.sh` suffix, but must have the `Execute` flag set to run.
 
 ```
-# these commands are equivalent
+# these commands are equivalent to set the execute bit
 chmod u=wrx,g=wrx,o=r script.sh
 chmod 774 script.sh
 ```
