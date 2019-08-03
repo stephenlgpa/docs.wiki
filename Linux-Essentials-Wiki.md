@@ -1,4 +1,8 @@
-# Running a VPS
+# Linux Essentials Wiki
+
+These are my notes for putting together a server on a VPS from beginning to end.
+
+## Contents
 
 1. [Installing Ubuntu](https://github.com/stephenlgpa/notes/wiki/Installing-Ubuntu-on-a-VPS)
 2. [Installing a Server]()
