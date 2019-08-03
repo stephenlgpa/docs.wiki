@@ -2,14 +2,14 @@
 
 ## Topics
 
-1. Basics
+**1. Basics**
  - [Script Basics](https://github.com/stephenlgpa/notes/wiki/Script-Basics)
  - [Strings, Quoting, and Escaping Characters]()
  - [Variables]()
  - [Loops]()
  - [Testing]()
  - 
-2. Other
+**2. Other**
  - [one]()
  - [two]()
  - [three]()
