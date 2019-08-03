@@ -3,7 +3,7 @@
 ## Topics
 
 1. Basics
- - [Script Structure]()
+ - [Script Basics](https://github.com/stephenlgpa/notes/wiki/Script-Basics)
  - [Strings, Quoting, and Escaping Characters]()
  - [Variables]()
  - [Loops]()
