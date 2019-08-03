@@ -4,5 +4,5 @@
 2. [Installing a Server]()
 3. [Running a Mail Server](https://github.com/stephenlgpa/notes/wiki/Mail-Server-on-an-Ubuntu-VPS)
 4. [Bash]()
-5. [Scripting Bash]()
-6. [VIM]()
+5. [Scripting Bash](https://github.com/stephenlgpa/notes/wiki/Scripting-Bash)
+6. [VIM](https://github.com/stephenlgpa/notes/wiki/VIM)
