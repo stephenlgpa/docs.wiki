@@ -5,4 +5,4 @@
 3. [Mail]()
 4. [Bash]()
 5. [Scripting]()
-6. [VIM]()
+6. [VIM](https://github.com/stephenlgpa/notes/wiki/VIM)
