@@ -3,10 +3,10 @@
 ## Search
 
 ```
-/searchTerm <enter> - search for next occurrence of the searchTerm
-?searchTerm <enter> - same
+/searchTerm or ?searchTerm - highlights next occurrence of searchTerm
+<enter> - goes to first occurrence, highlights others
 
-n - move cursor to next found.
+n - move cursor to next found result
 :noh - to remove highlighting (no highlighting)
 ```
 
