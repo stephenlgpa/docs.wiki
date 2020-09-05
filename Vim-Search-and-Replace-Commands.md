@@ -2,11 +2,13 @@
 
 ## Search
 
-- `/searchTerm <enter>`: search for occurrence of the searchTerm
-- or `?searchTerm <enter>`
-- then `n` (next found)
-- all occurrences are highlighted
-- `:noh` to remove highlighting (no highlighting)
+```
+/searchTerm <enter> - search for next occurrence of the searchTerm
+?searchTerm <enter> - same
+
+n - move cursor to next found.
+:noh - to remove highlighting (no highlighting)
+```
 
 ## Search and Replace
 
